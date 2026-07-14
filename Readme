@@ -1,0 +1,145 @@
+<div align="center">
+
+![Header](https://capsule-render.vercel.app/api?type=waving&color=6D28D9&height=220&section=header&text=Sujith%20Mogaveera&fontSize=50&animation=twinkling&fontColor=ffffff)
+
+<a href="https://github.com/SUJITH0007A">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&pause=1000&color=6D28D9&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Full+Stack+%2B+AI+Developer;Building+AceAI+%26+Coldping;Turning+Ideas+Into+Shipped+Products" alt="Typing SVG" />
+</a>
+
+![Open to Work](https://img.shields.io/badge/OPEN%20TO%20WORK-6D28D9?style=for-the-badge&logo=github&logoColor=white)
+
+![Profile Views](https://komarev.com/ghpvc/?username=SUJITH0007A&style=for-the-badge&color=6D28D9&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/SUJITH0007A?style=for-the-badge&color=6D28D9&label=FOLLOWERS)
+
+</div>
+
+---
+
+## 🧠 Who I Am
+
+```typescript
+const sujith = {
+  title: "Computer Science Student",
+  stack: {
+    languages: ["Java", "Python", "JavaScript", "TypeScript"],
+    frontend: ["React", "Vite", "Tailwind CSS"],
+    backend: ["Flask", "Node.js", "Express.js", "REST APIs"],
+    databases: ["MySQL", "PostgreSQL", "Supabase"],
+    aiAndTools: ["OpenCV", "Scikit-learn", "Pandas", "NumPy", "Groq API", "Prompt Engineering"],
+    devops: ["Git", "GitHub", "Docker", "Vercel"],
+    analytics: ["Power BI"],
+  },
+  launchedProjects: ["Coldping", "AceAI (Nexus-learn-Ai)"],
+  status: "Actively building AI-powered full-stack applications",
+  openTo: ["Full-time roles", "Internships", "Collaborations on AI/full-stack projects"],
+} as const;
+```
+
+---
+
+## 🚀 Featured Projects
+
+### ⚡ Coldping
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=SUJITH0007A&repo=Coldping&theme=nord&border_color=6D28D9&title_color=6D28D9&icon_color=6D28D9" alt="Coldping repo card" />
+</div>
+
+Hyper-personalized cold email generator powered by Gemini 2.5 Flash & Next.js 16. Extracts LinkedIn context to draft high-converting outreach in seconds.
+
+| Layer | Technology |
+|---|---|
+| Frontend | Next.js 16 |
+| AI Engine | Gemini 2.5 Flash |
+| Context Extraction | LinkedIn Profile Parsing |
+
+🔗 [Code](https://github.com/SUJITH0007A/Coldping)
+
+<br>
+
+### 🎓 AceAI (Nexus-learn-Ai)
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=SUJITH0007A&repo=Nexus-learn-Ai&theme=nord&border_color=6D28D9&title_color=6D28D9&icon_color=6D28D9" alt="Nexus-learn-Ai repo card" />
+</div>
+
+AceAI is a full-stack AI-powered application built with a Next.js frontend and a FastAPI backend. It provides features like document processing, AI-driven chat, quiz generation, note-taking, and web search.
+
+| Layer | Technology |
+|---|---|
+| Frontend | Next.js |
+| Backend | FastAPI |
+| Features | Document Processing, AI Chat, Quiz Generation, Note-Taking, Web Search |
+
+🔗 [Code](https://github.com/SUJITH0007A/Nexus-learn-Ai)
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**
+
+![Languages](https://skillicons.dev/icons?i=java,python,javascript,typescript)
+
+**Frontend**
+
+![Frontend](https://skillicons.dev/icons?i=react,vite,tailwind)
+
+**Backend / Infra**
+
+![Backend](https://skillicons.dev/icons?i=flask,nodejs,express,docker)
+
+**Cloud**
+
+![Cloud](https://skillicons.dev/icons?i=vercel,supabase)
+
+**AI / Database**
+
+![AI/DB](https://skillicons.dev/icons?i=mysql,postgres,opencv,sklearn,pandas,numpy)
+
+**Dev Tools**
+
+![Dev Tools](https://skillicons.dev/icons?i=git,github)
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=SUJITH0007A&show_icons=true&theme=nord&border_color=6D28D9&title_color=6D28D9&icon_color=6D28D9&text_color=c9cbd1" alt="GitHub Stats" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SUJITH0007A&layout=compact&theme=nord&border_color=6D28D9&title_color=6D28D9&text_color=c9cbd1" alt="Top Languages" width="39%" />
+
+<img src="https://streak-stats.demolab.com/?user=SUJITH0007A&theme=nord&border=6D28D9&ring=6D28D9&fire=6D28D9&currStreakLabel=6D28D9" alt="GitHub Streak Stats" width="70%" />
+
+</div>
+
+---
+
+## 🏆 Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=SUJITH0007A&theme=nord&no-frame=true&no-bg=true&row=1&column=7" alt="GitHub Trophies" />
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SUJITH0007A&theme=nord&color=6D28D9&line=6D28D9&point=ffffff&hide_border=true" alt="Contribution Activity Graph" />
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sujith-mogaveera-8110002b3)
+
+</div>
+
+---
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=6D28D9&height=150&section=footer&animation=twinkling)
